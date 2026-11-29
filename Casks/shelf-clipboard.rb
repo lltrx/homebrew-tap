@@ -16,6 +16,9 @@ cask "shelf-clipboard" do
 
   app "Shelf.app"
 
+  # Quit the running Shelf first; otherwise the old version keeps running after an upgrade.
+  uninstall quit: "com.turkifaisal.shelf"
+
   zap trash: [
     "~/Library/Application Support/Shelf",
     "~/Library/Preferences/com.turkifaisal.shelf.plist",
