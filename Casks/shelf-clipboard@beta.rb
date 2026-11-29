@@ -1,6 +1,6 @@
 cask "shelf-clipboard@beta" do
   version "2.1.0"
-  sha256 "8a0d184f673710f6fb7ed276b1bcd6eca39493a9d7316eb6bfb794c46b5b822e"
+  sha256 "a7244cc5d73e36cc477abf0fed0cb1ff508dd3cfb45c2f1bc7f09d7275526e1b"
 
   url "https://github.com/lltrx/shelf-clipboard/releases/download/v#{version}/Shelf-#{version}.zip"
   name "Shelf Beta"
